@@ -1,0 +1,891 @@
+stratum,date,metric_value
+Alpha,44200,81.59
+Delta,44200,0.03
+Omicron BA.1,44200,0.22
+Omicron BA.5,44200,0.01
+Other,44200,18.15
+Alpha,44207,83.97
+Delta,44207,0.02
+Omicron BA.1,44207,0.09
+Omicron BA.2,44207,0.01
+Other,44207,15.92
+Alpha,44214,88.68
+Delta,44214,0.04
+Omicron BA.1,44214,0.02
+Other,44214,11.26
+Alpha,44221,93.54
+Delta,44221,0.02
+Omicron BA.1,44221,0.01
+Omicron BA.5,44221,0.01
+Other,44221,6.42
+Alpha,44228,95.18
+Delta,44228,0.01
+Omicron BA.1,44228,0.04
+Omicron BA.5,44228,0.01
+Other,44228,4.77
+Alpha,44235,96.71
+Delta,44235,0.01
+Other,44235,3.28
+Alpha,44242,97.34
+Delta,44242,0.01
+Other,44242,2.65
+Alpha,44249,97.26
+Delta,44249,0.01
+Omicron BA.1,44249,0.01
+Other,44249,2.72
+Alpha,44256,96.77
+Delta,44256,0.04
+Omicron BA.1,44256,0.01
+Other,44256,3.19
+Alpha,44263,97.42
+Delta,44263,0.01
+Other,44263,2.56
+Alpha,44270,97.8
+Delta,44270,0.06
+Omicron BA.1,44270,0.01
+Other,44270,2.14
+Alpha,44277,97.92
+Delta,44277,0.16
+Omicron BA.2,44277,0.01
+Other,44277,1.92
+Alpha,44284,97.35
+Delta,44284,0.28
+Other,44284,2.37
+Alpha,44291,95.35
+Delta,44291,1.46
+Other,44291,3.18
+Alpha,44298,92.86
+Delta,44298,3.23
+Omicron BA.1,44298,0.02
+Other,44298,3.9
+Alpha,44305,88.22
+Delta,44305,7.63
+Other,44305,4.14
+Alpha,44312,82.1
+Delta,44312,14.3
+Omicron BA.1,44312,0.03
+Other,44312,3.57
+Alpha,44319,69.34
+Delta,44319,27.57
+Other,44319,3.1
+Alpha,44326,52.83
+Delta,44326,44.83
+Other,44326,2.34
+Alpha,44333,32.85
+Delta,44333,65.63
+Omicron BA.1,44333,0.01
+Other,44333,1.51
+Alpha,44340,16.99
+Delta,44340,82.11
+Other,44340,0.9
+Alpha,44347,8.48
+Delta,44347,91.1
+Other,44347,0.4
+Alpha,44354,4.22
+Delta,44354,95.44
+Other,44354,0.34
+Alpha,44361,1.46
+Delta,44361,98.36
+Other,44361,0.19
+Alpha,44368,0.94
+Delta,44368,98.83
+Other,44368,0.22
+Alpha,44375,0.52
+Delta,44375,99.32
+Other,44375,0.16
+Alpha,44382,0.21
+Delta,44382,99.55
+Omicron BA.1,44382,0.01
+Omicron BA.5,44382,0
+Other,44382,0.23
+Alpha,44389,0.08
+Delta,44389,99.65
+Other,44389,0.27
+Alpha,44396,0.07
+Delta,44396,99.66
+Omicron BA.1,44396,0.01
+Omicron BA.2,44396,0
+Other,44396,0.26
+Alpha,44403,0.04
+Delta,44403,99.8
+Omicron BA.1,44403,0.01
+Other,44403,0.16
+Alpha,44410,0.03
+Delta,44410,99.58
+Omicron BA.1,44410,0.01
+Other,44410,0.37
+Alpha,44417,0.01
+Delta,44417,98.44
+Omicron BA.1,44417,0.02
+Other,44417,1.52
+Alpha,44424,0.01
+Delta,44424,99.79
+Omicron BA.1,44424,0.01
+Omicron BA.5,44424,0
+Other,44424,0.18
+Alpha,44431,0.02
+Delta,44431,99.88
+Omicron BA.1,44431,0.02
+Other,44431,0.09
+Alpha,44438,0
+Delta,44438,99.84
+Omicron BA.1,44438,0.03
+Omicron BA.2,44438,0
+Other,44438,0.12
+Alpha,44445,0.01
+Delta,44445,99.83
+Omicron BA.1,44445,0.04
+Omicron BA.2,44445,0
+Other,44445,0.12
+Alpha,44452,0.02
+Delta,44452,99.78
+Omicron BA.1,44452,0.11
+Omicron BA.2,44452,0
+Other,44452,0.09
+Alpha,44459,0.01
+Delta,44459,99.76
+Omicron BA.1,44459,0.19
+Omicron BA.2,44459,0
+Other,44459,0.03
+Delta,44466,99.55
+Omicron BA.1,44466,0.34
+Omicron BA.2,44466,0.02
+Other,44466,0.09
+Alpha,44473,0.01
+Delta,44473,99.28
+Omicron BA.1,44473,0.57
+Omicron BA.2,44473,0.02
+Other,44473,0.12
+Alpha,44480,0.01
+Delta,44480,98.71
+Omicron BA.1,44480,1.12
+Omicron BA.2,44480,0.03
+Other,44480,0.13
+Alpha,44487,0.01
+Delta,44487,98.64
+Omicron BA.1,44487,1.22
+Omicron BA.2,44487,0.03
+Other,44487,0.1
+Alpha,44494,0
+Delta,44494,98.68
+Omicron BA.1,44494,1.17
+Omicron BA.2,44494,0.05
+Other,44494,0.09
+Delta,44501,98.67
+Omicron BA.1,44501,1.21
+Omicron BA.2,44501,0.08
+Other,44501,0.05
+Delta,44508,98.47
+Omicron BA.1,44508,1.28
+Omicron BA.2,44508,0.17
+Other,44508,0.08
+Delta,44515,98.24
+Omicron BA.1,44515,1.45
+Omicron BA.2,44515,0.23
+Other,44515,0.09
+Delta,44522,97.94
+Omicron BA.1,44522,1.68
+Omicron BA.2,44522,0.31
+Omicron BA.5,44522,0
+Other,44522,0.07
+Delta,44529,96.18
+Omicron BA.1,44529,3.29
+Omicron BA.2,44529,0.43
+Other,44529,0.09
+Delta,44536,78.75
+Omicron BA.1,44536,20.4
+Omicron BA.2,44536,0.65
+Other,44536,0.2
+Delta,44543,34.91
+Omicron BA.1,44543,63.98
+Omicron BA.2,44543,0.79
+Omicron BA.4,44543,0
+Omicron BA.5,44543,0.02
+Other,44543,0.29
+Alpha,44550,0
+Delta,44550,13.55
+Omicron BA.1,44550,84.77
+Omicron BA.2,44550,1.35
+Omicron BA.5,44550,0
+Other,44550,0.33
+Alpha,44557,0
+Delta,44557,3.91
+Omicron BA.1,44557,94.42
+Omicron BA.2,44557,1.36
+Omicron BA.4,44557,0
+Omicron BA.5,44557,0.01
+Other,44557,0.3
+Alpha,44564,0
+Delta,44564,1.83
+Omicron BA.1,44564,96.08
+Omicron BA.2,44564,1.72
+Omicron BA.2.75,44564,0
+Omicron BA.4,44564,0
+Omicron BA.5,44564,0.01
+Other,44564,0.35
+Delta,44571,0.72
+Omicron BA.1,44571,96.18
+Omicron BA.2,44571,2.85
+Omicron BA.5,44571,0.01
+Other,44571,0.24
+Delta,44578,0.29
+Omicron BA.1,44578,94.78
+Omicron BA.2,44578,4.67
+Omicron BA.4,44578,0
+Omicron BA.5,44578,0.01
+Other,44578,0.25
+Delta,44585,0.09
+Omicron BA.1,44585,90.52
+Omicron BA.2,44585,9.2
+Omicron BA.4,44585,0
+Omicron BA.5,44585,0.01
+Other,44585,0.18
+Alpha,44592,0
+Delta,44592,0.06
+Omicron BA.1,44592,83.28
+Omicron BA.2,44592,16.36
+Omicron BA.4,44592,0
+Omicron BA.5,44592,0.01
+Omicron XBB,44592,0
+Other,44592,0.28
+Delta,44599,0.04
+Omicron BA.1,44599,73.53
+Omicron BA.2,44599,26.11
+Omicron BA.5,44599,0.01
+Other,44599,0.31
+Delta,44606,0.04
+Omicron BA.1,44606,56.36
+Omicron BA.2,44606,43.3
+Omicron BA.4,44606,0
+Omicron BA.5,44606,0.01
+Other,44606,0.29
+Delta,44613,0.02
+Omicron BA.1,44613,40.45
+Omicron BA.2,44613,59.06
+Omicron BA.4,44613,0
+Omicron BA.5,44613,0.02
+Other,44613,0.45
+Delta,44620,0.01
+Omicron BA.1,44620,23.9
+Omicron BA.2,44620,75.65
+Omicron BA.4,44620,0
+Omicron BA.5,44620,0.01
+Other,44620,0.43
+Delta,44627,0.01
+Omicron BA.1,44627,14.16
+Omicron BA.2,44627,85.22
+Omicron BA.5,44627,0.01
+Other,44627,0.6
+Delta,44634,0.01
+Omicron BA.1,44634,8.17
+Omicron BA.2,44634,91.16
+Omicron BA.4,44634,0.01
+Omicron BA.5,44634,0.02
+Other,44634,0.63
+Delta,44641,0.01
+Omicron BA.1,44641,4.48
+Omicron BA.2,44641,94.74
+Omicron BA.4,44641,0.02
+Omicron BA.5,44641,0.05
+Other,44641,0.71
+Omicron BA.1,44648,3.14
+Omicron BA.2,44648,95.88
+Omicron BA.4,44648,0.06
+Omicron BA.5,44648,0.11
+Other,44648,0.81
+Delta,44655,0.01
+Omicron BA.1,44655,1.98
+Omicron BA.2,44655,96.79
+Omicron BA.4,44655,0.14
+Omicron BA.5,44655,0.22
+Other,44655,0.86
+Omicron BA.1,44662,1.19
+Omicron BA.2,44662,97.43
+Omicron BA.4,44662,0.13
+Omicron BA.5,44662,0.31
+Other,44662,0.94
+Alpha,44669,0.01
+Omicron BA.1,44669,0.79
+Omicron BA.2,44669,97.22
+Omicron BA.4,44669,0.19
+Omicron BA.5,44669,0.57
+Other,44669,1.21
+Omicron BA.1,44676,0.47
+Omicron BA.2,44676,96.27
+Omicron BA.4,44676,0.67
+Omicron BA.5,44676,0.88
+Other,44676,1.7
+Omicron BA.1,44683,0.32
+Omicron BA.2,44683,95.06
+Omicron BA.4,44683,1.65
+Omicron BA.5,44683,1.74
+Other,44683,1.23
+Omicron BA.1,44690,0.34
+Omicron BA.2,44690,91.18
+Omicron BA.4,44690,3.61
+Omicron BA.5,44690,3.42
+Other,44690,1.45
+Omicron BA.1,44697,0.21
+Omicron BA.2,44697,84.82
+Omicron BA.4,44697,5.77
+Omicron BA.5,44697,7.43
+Other,44697,1.77
+Omicron BA.1,44704,0.04
+Omicron BA.2,44704,73.28
+Omicron BA.4,44704,9.09
+Omicron BA.5,44704,16.45
+Other,44704,1.13
+Delta,44711,0.03
+Omicron BA.1,44711,0.07
+Omicron BA.2,44711,54.32
+Omicron BA.4,44711,15.64
+Omicron BA.5,44711,28.93
+Other,44711,1.01
+Delta,44718,0.04
+Omicron BA.1,44718,0.04
+Omicron BA.2,44718,35.9
+Omicron BA.4,44718,19.51
+Omicron BA.5,44718,42.9
+Other,44718,1.62
+Omicron BA.1,44725,0.06
+Omicron BA.2,44725,22.81
+Omicron BA.2.75,44725,0.02
+Omicron BA.4,44725,20.89
+Omicron BA.5,44725,54.65
+Other,44725,1.57
+Omicron BA.1,44732,0.03
+Omicron BA.2,44732,13.58
+Omicron BA.2.75,44732,0.1
+Omicron BA.4,44732,19.69
+Omicron BA.5,44732,64.84
+Other,44732,1.77
+Delta,44739,0.01
+Omicron BA.1,44739,0.01
+Omicron BA.2,44739,7.34
+Omicron BA.2.75,44739,0.04
+Omicron BA.4,44739,19.51
+Omicron BA.5,44739,71.43
+Other,44739,1.65
+Omicron BA.1,44746,0.02
+Omicron BA.2,44746,4.62
+Omicron BA.2.75,44746,0.04
+Omicron BA.4,44746,15.8
+Omicron BA.5,44746,77.88
+Other,44746,1.64
+Delta,44753,0.02
+Omicron BA.1,44753,0.01
+Omicron BA.2,44753,2.44
+Omicron BA.2.75,44753,0.06
+Omicron BA.4,44753,15.02
+Omicron BA.5,44753,80.62
+Other,44753,1.82
+Omicron BA.1,44760,0.03
+Omicron BA.2,44760,1.49
+Omicron BA.2.75,44760,0.1
+Omicron BA.4,44760,13.13
+Omicron BA.5,44760,84.17
+Other,44760,1.08
+Omicron BA.2,44767,1.13
+Omicron BA.2.75,44767,0.09
+Omicron BA.4,44767,12.09
+Omicron BA.5,44767,85.17
+Other,44767,1.52
+Omicron BA.1,44774,0.02
+Omicron BA.2,44774,0.74
+Omicron BA.2.75,44774,0.33
+Omicron BA.4,44774,12.49
+Omicron BA.5,44774,85.06
+Other,44774,1.36
+Omicron BA.1,44781,0.02
+Omicron BA.2,44781,0.26
+Omicron BA.2.75,44781,0.62
+Omicron BA.4,44781,10.13
+Omicron BA.5,44781,87.27
+Omicron XBB,44781,0.02
+Other,44781,1.68
+Omicron BA.1,44788,0.03
+Omicron BA.2,44788,0.79
+Omicron BA.2.75,44788,0.72
+Omicron BA.4,44788,8.73
+Omicron BA.5,44788,87.18
+Other,44788,2.55
+Omicron BA.2,44795,0.29
+Omicron BA.2.75,44795,1.15
+Omicron BA.4,44795,9.13
+Omicron BA.5,44795,86.92
+Other,44795,2.51
+Omicron BA.1,44802,0.04
+Omicron BA.2,44802,0.32
+Omicron BA.2.75,44802,1.44
+Omicron BA.4,44802,9.19
+Omicron BA.5,44802,88.04
+Other,44802,0.96
+Omicron BA.1,44809,0.04
+Omicron BA.2,44809,0.44
+Omicron BA.2.75,44809,2.65
+Omicron BA.4,44809,9.12
+Omicron BA.5,44809,86.22
+Omicron XBB,44809,0.04
+Other,44809,1.49
+Omicron BA.1,44816,0.04
+Omicron BA.2,44816,0.29
+Omicron BA.2.75,44816,4.15
+Omicron BA.4,44816,7.13
+Omicron BA.5,44816,87.18
+Omicron XBB,44816,0.07
+Other,44816,1.15
+Omicron BA.1,44823,0.05
+Omicron BA.2,44823,0.27
+Omicron BA.2.75,44823,5.28
+Omicron BA.4,44823,6.37
+Omicron BA.5,44823,86.34
+Omicron XBB,44823,0.1
+Other,44823,1.6
+Omicron BA.1,44830,0.04
+Omicron BA.2,44830,0.37
+Omicron BA.2.75,44830,4.19
+Omicron BA.4,44830,5.58
+Omicron BA.5,44830,87.86
+Omicron XBB,44830,0.25
+Other,44830,1.71
+Omicron BA.1,44837,0.01
+Omicron BA.2,44837,0.56
+Omicron BA.2.75,44837,5.32
+Omicron BA.4,44837,5.12
+Omicron BA.5,44837,86.5
+Omicron XBB,44837,0.32
+Other,44837,2.16
+Omicron BA.2,44844,0.39
+Omicron BA.2.75,44844,5.21
+Omicron BA.4,44844,4.67
+Omicron BA.5,44844,87.28
+Omicron XBB,44844,0.69
+Other,44844,1.76
+Omicron BA.1,44851,0.06
+Omicron BA.2,44851,1.09
+Omicron BA.2.75,44851,6.71
+Omicron BA.4,44851,3.88
+Omicron BA.5,44851,85.68
+Omicron XBB,44851,1.27
+Other,44851,1.31
+Omicron BA.1,44858,0.03
+Omicron BA.2,44858,1.16
+Omicron BA.2.75,44858,8.52
+Omicron BA.4,44858,3.35
+Omicron BA.5,44858,84.31
+Omicron XBB,44858,1.32
+Other,44858,1.32
+Delta,44865,0.04
+Omicron BA.1,44865,0.04
+Omicron BA.2,44865,1.44
+Omicron BA.2.75,44865,7.86
+Omicron BA.4,44865,2.48
+Omicron BA.5,44865,84.67
+Omicron XBB,44865,2.15
+Other,44865,1.33
+Omicron BA.2,44872,2.37
+Omicron BA.2.75,44872,10.43
+Omicron BA.4,44872,2.41
+Omicron BA.5,44872,80.18
+Omicron XBB,44872,3.65
+Other,44872,0.96
+Omicron BA.2,44879,3.02
+Omicron BA.2.75,44879,9.55
+Omicron BA.4,44879,1.37
+Omicron BA.5,44879,80.94
+Omicron XBB,44879,3.83
+Other,44879,1.29
+Omicron BA.1,44886,0.03
+Omicron BA.2,44886,7.09
+Omicron BA.2.75,44886,9.38
+Omicron BA.4,44886,1.41
+Omicron BA.5,44886,76.19
+Omicron XBB,44886,4.77
+Other,44886,1.11
+Omicron BA.2,44893,7.65
+Omicron BA.2.75,44893,9.46
+Omicron BA.4,44893,0.99
+Omicron BA.5,44893,76.31
+Omicron XBB,44893,4.74
+Other,44893,0.85
+Omicron BA.1,44900,0.02
+Omicron BA.2,44900,10.58
+Omicron BA.2.75,44900,9.26
+Omicron BA.4,44900,0.66
+Omicron BA.5,44900,73.36
+Omicron XBB,44900,5.09
+Other,44900,1.03
+Omicron BA.1,44907,0.02
+Omicron BA.2,44907,14.24
+Omicron BA.2.75,44907,7.66
+Omicron BA.4,44907,0.63
+Omicron BA.5,44907,70.17
+Omicron XBB,44907,5.85
+Other,44907,1.43
+Omicron BA.1,44914,0.03
+Omicron BA.2,44914,17.58
+Omicron BA.2.75,44914,6.83
+Omicron BA.4,44914,0.55
+Omicron BA.5,44914,66.93
+Omicron XBB,44914,6.39
+Other,44914,1.69
+Delta,44921,0.02
+Omicron BA.2,44921,22.59
+Omicron BA.2.75,44921,7.58
+Omicron BA.4,44921,0.39
+Omicron BA.5,44921,58.95
+Omicron XBB,44921,8.88
+Other,44921,1.6
+Omicron BA.1,44928,0.02
+Omicron BA.2,44928,24.92
+Omicron BA.2.75,44928,8.45
+Omicron BA.4,44928,0.57
+Omicron BA.5,44928,55.8
+Omicron XBB,44928,8.56
+Other,44928,1.69
+Omicron BA.1,44935,0.03
+Omicron BA.2,44935,26.54
+Omicron BA.2.75,44935,6.34
+Omicron BA.4,44935,0.55
+Omicron BA.5,44935,52.91
+Omicron XBB,44935,11.65
+Other,44935,1.96
+Omicron BA.2,44942,27.73
+Omicron BA.2.75,44942,5.87
+Omicron BA.4,44942,0.27
+Omicron BA.5,44942,47.24
+Omicron XBB,44942,17.69
+Other,44942,1.2
+Omicron BA.2,44949,32.07
+Omicron BA.2.75,44949,4.63
+Omicron BA.4,44949,0.2
+Omicron BA.5,44949,40.61
+Omicron XBB,44949,21.5
+Other,44949,0.99
+Omicron BA.2,44956,29.11
+Omicron BA.2.75,44956,2.75
+Omicron BA.4,44956,0.11
+Omicron BA.5,44956,35.88
+Omicron XBB,44956,31.25
+Other,44956,0.9
+Omicron BA.2,44963,28.08
+Omicron BA.2.75,44963,2.99
+Omicron BA.4,44963,0.07
+Omicron BA.5,44963,24.28
+Omicron XBB,44963,42.88
+Other,44963,1.7
+Omicron BA.2,44970,24.55
+Omicron BA.2.75,44970,2.35
+Omicron BA.5,44970,23.19
+Omicron XBB,44970,48.25
+Other,44970,1.66
+Omicron BA.2,44977,23.64
+Omicron BA.2.75,44977,1.56
+Omicron BA.4,44977,0.02
+Omicron BA.5,44977,16.14
+Omicron XBB,44977,57.09
+Other,44977,1.56
+Omicron BA.2,44984,21.95
+Omicron BA.2.75,44984,1.19
+Omicron BA.5,44984,11.91
+Omicron XBB,44984,63.86
+Other,44984,1.08
+Omicron BA.2,44991,16.24
+Omicron BA.2.75,44991,1.22
+Omicron BA.5,44991,9.4
+Omicron XBB,44991,71.53
+Other,44991,1.6
+Omicron BA.2,44998,14.4
+Omicron BA.2.75,44998,1.56
+Omicron BA.5,44998,7.74
+Omicron XBB,44998,75.08
+Other,44998,1.22
+Omicron BA.2,45005,11.56
+Omicron BA.2.75,45005,1.31
+Omicron BA.5,45005,6.77
+Omicron XBB,45005,79.13
+Other,45005,1.22
+Omicron BA.2,45012,10.96
+Omicron BA.2.75,45012,1.15
+Omicron BA.5,45012,4.97
+Omicron XBB,45012,81.81
+Other,45012,1.11
+Omicron BA.2,45019,10.84
+Omicron BA.2.75,45019,1.32
+Omicron BA.5,45019,3.72
+Omicron XBB,45019,82.96
+Other,45019,1.16
+Delta,45026,0.08
+Omicron BA.2,45026,8.54
+Omicron BA.2.75,45026,0.38
+Omicron BA.5,45026,1.69
+Omicron XBB,45026,88.23
+Other,45026,1.08
+Omicron BA.2,45033,7.51
+Omicron BA.2.75,45033,1.01
+Omicron BA.5,45033,1.56
+Omicron XBB,45033,89.19
+Other,45033,0.73
+Omicron BA.2,45040,5.63
+Omicron BA.2.75,45040,0.89
+Omicron BA.2.86,45040,0.1
+Omicron BA.5,45040,0.49
+Omicron XBB,45040,91.21
+Other,45040,1.68
+Omicron BA.2,45047,4.46
+Omicron BA.5,45047,0.45
+Omicron XBB,45047,93.76
+Other,45047,1.34
+Omicron BA.2,45054,4.12
+Omicron BA.2.75,45054,0.15
+Omicron BA.5,45054,0.3
+Omicron XBB,45054,94.36
+Other,45054,1.07
+Omicron BA.2,45061,3.99
+Omicron BA.2.75,45061,0.31
+Omicron BA.4,45061,0.15
+Omicron BA.5,45061,0.31
+Omicron XBB,45061,94.48
+Other,45061,0.77
+Omicron BA.2,45068,3.83
+Omicron BA.2.75,45068,0.4
+Omicron BA.5,45068,0.4
+Omicron XBB,45068,94.56
+Other,45068,0.81
+Omicron BA.2,45075,1.84
+Omicron BA.2.75,45075,0.23
+Omicron BA.5,45075,0.23
+Omicron XBB,45075,95.86
+Other,45075,1.84
+Omicron BA.2,45082,3.6
+Omicron BA.2.75,45082,0.28
+Omicron BA.5,45082,0.83
+Omicron XBB,45082,94.18
+Other,45082,1.11
+Omicron BA.2,45089,1.3
+Omicron BA.5,45089,0.87
+Omicron XBB,45089,96.54
+Other,45089,1.3
+Omicron BA.1,45096,0.5
+Omicron BA.2,45096,2
+Omicron BA.2.86,45096,1
+Omicron BA.5,45096,0.5
+Omicron XBB,45096,95
+Other,45096,1
+Omicron BA.2,45103,2.67
+Omicron BA.5,45103,0.67
+Omicron JN.1,45103,0.66
+Omicron XBB,45103,95.36
+Other,45103,1.33
+Omicron BA.2,45110,2.31
+Omicron BA.5,45110,0.46
+Omicron XBB,45110,96.76
+Other,45110,0.46
+Omicron BA.2,45117,2.73
+Omicron BA.5,45117,0.78
+Omicron XBB,45117,96.09
+Other,45117,0.39
+Omicron BA.2,45124,2.29
+Omicron BA.5,45124,0.29
+Omicron XBB,45124,97.42
+Omicron BA.2,45131,2.38
+Omicron BA.2.75,45131,0.22
+Omicron JN.1,45131,0.22
+Omicron XBB,45131,96.54
+Other,45131,0.87
+Omicron BA.2,45138,1.57
+Omicron BA.2.86,45138,0.16
+Omicron BA.5,45138,0.16
+Omicron XBB,45138,97.8
+Other,45138,0.31
+Omicron BA.2,45145,2.42
+Omicron BA.2.86,45145,0.15
+Omicron BA.5,45145,0.15
+Omicron XBB,45145,96.97
+Other,45145,0.3
+Omicron BA.2,45152,1.98
+Omicron BA.2.86,45152,0.28
+Omicron BA.5,45152,0.42
+Omicron XBB,45152,96.75
+Other,45152,0.57
+Omicron BA.2,45159,2.56
+Omicron BA.2.75,45159,0.12
+Omicron BA.2.86,45159,3.9
+Omicron BA.5,45159,0.37
+Omicron XBB,45159,92.32
+Other,45159,0.73
+Omicron BA.2,45166,1.62
+Omicron BA.2.86,45166,0.76
+Omicron BA.5,45166,0.22
+Omicron JN.1,45166,0.11
+Omicron XBB,45166,96.97
+Other,45166,0.32
+Omicron BA.2,45173,1.94
+Omicron BA.2.86,45173,1.08
+Omicron BA.5,45173,0.08
+Omicron XBB,45173,96.13
+Other,45173,0.77
+Omicron BA.2,45180,2.29
+Omicron BA.2.86,45180,1.19
+Omicron BA.5,45180,0.18
+Omicron JN.1,45180,0.09
+Omicron XBB,45180,95.05
+Other,45180,1.19
+Omicron BA.2,45187,1.48
+Omicron BA.2.86,45187,1.78
+Omicron BA.5,45187,0.07
+Omicron JN.1,45187,0.07
+Omicron XBB,45187,95.7
+Other,45187,0.89
+Omicron BA.2,45194,2.61
+Omicron BA.2.86,45194,2.61
+Omicron BA.5,45194,0.13
+Omicron JN.1,45194,0.26
+Omicron XBB,45194,93.81
+Other,45194,0.59
+Omicron BA.1,45201,0.06
+Omicron BA.2,45201,2.38
+Omicron BA.2.86,45201,3.21
+Omicron BA.5,45201,0.28
+Omicron JN.1,45201,0.33
+Omicron XBB,45201,92.87
+Other,45201,0.88
+Omicron BA.2,45208,2.58
+Omicron BA.2.86,45208,4.25
+Omicron BA.5,45208,0.07
+Omicron JN.1,45208,0.14
+Omicron XBB,45208,92.12
+Other,45208,0.84
+Omicron BA.2,45215,2.04
+Omicron BA.2.86,45215,6.55
+Omicron JN.1,45215,0.94
+Omicron XBB,45215,89.45
+Other,45215,1.02
+Omicron BA.2,45222,1.33
+Omicron BA.2.86,45222,10.41
+Omicron BA.5,45222,0.09
+Omicron JN.1,45222,1.69
+Omicron XBB,45222,85.68
+Other,45222,0.8
+Omicron BA.2,45229,0.8
+Omicron BA.2.86,45229,12.08
+Omicron JN.1,45229,2.52
+Omicron XBB,45229,83.27
+Other,45229,1.33
+Omicron BA.2,45236,1.27
+Omicron BA.2.86,45236,10.16
+Omicron JN.1,45236,5.78
+Omicron XBB,45236,81.52
+Other,45236,1.27
+Omicron BA.2,45243,0.59
+Omicron BA.2.86,45243,13.95
+Omicron BA.4,45243,0.15
+Omicron BA.5,45243,0.15
+Omicron JN.1,45243,12.63
+Omicron XBB,45243,70.34
+Other,45243,2.2
+Omicron BA.2,45250,1.23
+Omicron BA.2.86,45250,18.8
+Omicron BA.5,45250,0.15
+Omicron JN.1,45250,19.11
+Omicron XBB,45250,58.71
+Other,45250,2
+Omicron BA.2,45257,1.12
+Omicron BA.2.75,45257,0.12
+Omicron BA.2.86,45257,19.35
+Omicron JN.1,45257,26.67
+Omicron XBB,45257,51.12
+Other,45257,1.61
+Omicron BA.2,45264,1.24
+Omicron BA.2.86,45264,20.35
+Omicron JN.1,45264,39.04
+Omicron XBB,45264,37.63
+Other,45264,1.74
+Omicron BA.2,45271,1.75
+Omicron BA.2.75,45271,0.07
+Omicron BA.2.86,45271,22.25
+Omicron JN.1,45271,44.35
+Omicron XBB,45271,30.78
+Other,45271,0.8
+Omicron BA.2,45278,1.99
+Omicron BA.2.86,45278,16.04
+Omicron JN.1,45278,55.11
+Omicron XBB,45278,25.29
+Other,45278,1.58
+Omicron BA.2,45285,1.33
+Omicron BA.2.86,45285,16.34
+Omicron BA.4,45285,0.07
+Omicron JN.1,45285,62.64
+Omicron XBB,45285,17.46
+Other,45285,2.16
+Omicron BA.2,45292,1.56
+Omicron BA.2.86,45292,12.09
+Omicron JN.1,45292,69.87
+Omicron XBB,45292,13.72
+Other,45292,2.76
+Omicron BA.2,45299,2.27
+Omicron BA.2.86,45299,10.79
+Omicron JN.1,45299,73.35
+Omicron XBB,45299,8.98
+Other,45299,4.62
+Omicron BA.2,45306,2.54
+Omicron BA.2.86,45306,9.03
+Omicron JN.1,45306,79.02
+Omicron XBB,45306,5.08
+Other,45306,4.33
+Omicron BA.2,45313,2.59
+Omicron BA.2.86,45313,6.51
+Omicron BA.4,45313,0.08
+Omicron JN.1,45313,82.65
+Omicron XBB,45313,3.85
+Other,45313,4.32
+Omicron BA.2,45320,2.8
+Omicron BA.2.86,45320,6.18
+Omicron JN.1,45320,80.87
+Omicron XBB,45320,3
+Other,45320,7.15
+Omicron BA.2,45327,3.49
+Omicron BA.2.86,45327,6.51
+Omicron JN.1,45327,79.25
+Omicron XBB,45327,3.73
+Other,45327,7.11
+Omicron BA.2,45334,2.63
+Omicron BA.2.86,45334,5.92
+Omicron BA.5,45334,0.16
+Omicron JN.1,45334,82.57
+Omicron XBB,45334,2.8
+Other,45334,5.92
+Omicron BA.2,45341,3.08
+Omicron BA.2.86,45341,3.64
+Omicron JN.1,45341,83.19
+Omicron XBB,45341,1.68
+Other,45341,8.4
+Omicron BA.2,45348,1.49
+Omicron BA.2.86,45348,5.2
+Omicron BA.5,45348,0.37
+Omicron JN.1,45348,86.62
+Omicron XBB,45348,1.12
+Other,45348,5.2
+Omicron BA.1,45355,0.24
+Omicron BA.2,45355,1.22
+Omicron BA.2.86,45355,2.43
+Omicron JN.1,45355,88.32
+Omicron XBB,45355,1.95
+Other,45355,5.84
+Omicron BA.2,45362,1.1
+Omicron BA.2.86,45362,1.54
+Omicron JN.1,45362,92.95
+Omicron XBB,45362,0.66
+Other,45362,3.74
+Omicron BA.2,45369,1.58
+Omicron BA.2.86,45369,1.9
+Omicron JN.1,45369,92.09
+Omicron XBB,45369,0.63
+Other,45369,3.8
+Omicron BA.2,45376,0.63
+Omicron BA.2.86,45376,2.53
+Omicron JN.1,45376,89.24
+Other,45376,7.59
+Omicron BA.2.86,45383,8.33
+Omicron JN.1,45383,83.33
+Other,45383,8.33
